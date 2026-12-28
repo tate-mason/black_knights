@@ -1,0 +1,231 @@
+\documentclass[11pt]{article}
+
+% ── Packages ────────────────────────────────────────────────
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{natbib}
+\bibliographystyle{plainnat}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{float}
+% code packages
+\usepackage{listings}
+\usepackage{inconsolata}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true}
+\usepackage{csvsimple}
+
+% ── Hyperref setup ──────────────────────────────────────────
+
+\hypersetup{
+    colorlinks = true,
+    linkcolor  = black,
+    citecolor  = black,
+    urlcolor   = blue
+}
+
+% ── Theorem environments ────────────────────────────────────
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+% ── Spacing ─────────────────────────────────────────────────
+\onehalfspacing
+
+% ── Title block ─────────────────────────────────────────────
+\title{Extremist Populism and Labor Unions: Investigating the Black Legion's Impact on Union Participation
+}
+\author{Tate Mason}
+\date{\today}
+
+% ============================================================
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\newpage
+
+\section{Introduction}
+
+During the interwar period, the United States was home to wideespread social
+change and turbulent economic conditions. The boom period of the first half of
+the post-World War 1 years was immediately followed by the Great Depression,
+plunging domestic and global markets into disrepair. Beyond economic conditions,
+Americans were also contending with the societal aftermath of the war. Soldiers
+haunted by memories of war, expanded rights for women, and changing racial
+compositions by way of the Great Migration. These conditions allowed for the
+proliferation of populist figures, providing comfort through conservative
+rhetoric. 
+
+There are countless examples of such populists. Father Coughlin was a radio
+personality, using religion as a vehicle for his hate speech before being barred
+from the airwaves as his views became more extreme \citet{COUGHLIN SOURCE}. Huey Long was a Louisiana
+based figure and formed a prolific political career off of his xenophobic
+messaging, pandering to a constituency which was unwilling to part with its idea
+of America \citet{LONG SOURCE}. Most famously, the Ku Klux Klan was a hate group founded during the Reconstruction period following the Civil War. During the interwar period, the Klan reemerged from a dormant period \citet{SECOND KLAN}. The second Klan was a violent hate group, eventually being deemed a terrorist group by the Texas government. The second Klan was not the only organization inspired by the Reconstruction Ku Klux Klan.
+
+The Black Legion was a hate group started in Lima, Ohio as an ode to the
+Antebellum South. Dr. William Shepherd was the first leader of the group,
+founding the group in FIND YEAR and leading it as largely ritualistic and
+fraternal. Donning black robes instead of the white attributed to the Klan,
+Shepherd's Legion was primarily motivated to preserve Antebellum culture. His
+reign was not non-violent, but its primary concern was the promotion and
+preservation of conservative ideals. In 1932, Virgil Effinger seized control of
+the group. He implemented a militant culuture by which the group would use
+violence to impart its worldview. Effinger's Legion orchestrated attacks on
+prominent politicians, judges, business leaders, and other public figures. Along
+these lines, the new Legion also began to recruit with the aim of having members
+with positions of power. Isaac White, a prominent employee at Ford Motor
+Company, is one such example.
+
+The Legion was anti-union, viewing it as analagous to communism \citet{BL UNION}. They would agitate at labor protests and threaten union leaders as a show of force. This mechanism informs this paper's topic: did the presence of the Black Legion have an impact on union activity? To answer, I am seeking data on both union voting within a firm as well as union membership at a higher level, allowing me to see the Legion's sphere of influence. The voting data would allow me to see if the threat of the Legion dampened worker power in collective bargaining. The membership data allows me to see if this effect was contained to certain companies and departments within, or if it spread across companies.
+
+This document proceeds as follows: section two goes into the history of the era
+and the Black Legion in more detail. Section three describes the data and
+research design. Section four describes next steps and areas of difficulty.
+
+% FIND SOURCES AND PLACE APPROPRIATELY
+\section{Historical Setting}
+
+Following World War 1, the United States saw a period of economic prosperity in
+the 1920's. INSERT DETERMINANTS OF BOOM PERIOD - WHY IT WAS COOL. Alongside
+positive economic circumstances, the United States was undergoing societal
+changes which granted rights to previously oppressed classes like women, who
+received the right to vote in 1920. Simultaneously, mobility movements for black Americans became widespread. The Great Migration saw waves of Southern black Americans depart for economic opportunity in the North and West of the country, as well as escape oppressive Jim Crow Laws. The 1920's would end with the largest economic downturn of that era in the Great Depression. The Depression led to destitution of previously comfortable Americans. To cope with their circumstances, many Americans sought someone to blame. 
+
+\subsection{Populist Figures}
+
+% ADD TO THIS
+Populist rhetoric had been growing in popularity even before the Depression. As
+society progressed, some Americans clung to the ideals they were familar with.
+Populist figures used the idea of "the good old days" to garner support for
+conservative politics. For some figures "the good old days" implied a time when
+the country was a place for white, anglo-saxon, protestant (WASP) men, and all
+other kinds of people were below. Thus, populist figures had a large variety of
+people to blame America's societal woes on.
+
+Father Charles Coughlin was born in (PLACE) in (TIME). He was a deeply religious
+man of (DENOMINATION) faith. He rose to prominence via the advent of the radio.
+His radio show reached (AMOUNT) people each broadcast. Coughlin was vehemently
+anti-Jewish and anti-Catholic (CONFIRM). His rhetoric was deeply antisemitic,
+spreading conspiracies of a Jewish world order. Eventually, he was barred from
+public radio broadcasts as he became increasingly hateful to the point of
+inadvertantly inspiring his listeners to violence. Coughlin was deeply influential as an early
+conservative media figure. 
+
+% ADD TO THIS
+Huey Long was a figure similar to Coughlin. Long, born in (PLACE) in (TIME), was
+a Louisiana politician, running on a platform of deeply conservative values. He
+was able to last in politics for (YEARS) years. Long, like Coughlin, set a
+blueprint for a certain sect of contemporary conservatives.
+
+% ADD 2 SENTENCES TO THIS
+The Second Ku Klux Klan was born out of the remnants of Ku Klux Klan founded
+after the American Civil War. The Klan was primarily concentrated in Southern
+America, but spread across the country \citet{OREGON CITE}. The Klan wanted to
+preserve American ideals from the 1800's, implying WASP men were to be held at
+the top of the societal ladder. The group employed violence to achieve its
+goals, targeting racial and religious minorities as a show of force against
+societal progression \citet{CRIMES}. By the 1980's, the Klan would be classed as a terrorist organization and any members seen with their mask on would be arrested \citet{KLAN TERROR}. The Second Klan is the most well-known populist terrorist organization in American history but other organizations were similar in purpose and rhetoric.
+
+\subsection{The Black Legion}
+
+The Black Legion was founded in 1918 by Dr. William Shepherd in Lima, Ohio.
+Shepherd was a proponent of similar ideals to those exhibited by Coughlin, Long,
+or the Klan, feeling that America was better off under Antebellum society. An
+ode to this era, Shepherd's Legion was an augmentation of the Reconstruction-era
+Ku Klux Klan. Adorned in black robes \citet{LEGION PHOTO}, the Legion provided a
+fraternity for men in the Rust Belt to share their beliefs without reproach.
+The Legion at this time was largely non-violent, with the rituals being the main
+purpose of the group. However, more extreme members did engage in "thrill-kills"
+by which they impose their agenda through violence. At this time, the Legion
+was disorganized across the region. Shepherd's Legion would be completely
+overhauled in the early 1930's as leadership changes and a changing regional
+makeup led to conditions which grew the appeal of the Legion.
+% GO THROUGH AND SOURCE EVERY CLAIM
+Virgil Effinger took control of the Legion in 1932. Effinger (INSERT ALL
+BACKGROUND OVER NEXT TWO SENTENCES). The group became more akin to a militarized
+organization. Effinger created a more cohesive Legion which would act in consort
+rather than in a chapter-by-chapter manner. Violence became more coordinated as
+a result of the leadership change, with attacks being targeted to futher the
+Legion's aims. 
+% GO THROUGH AND SOURCE EVERY CLAIM
+The Black Legion primarily targeted prominent figures in politics, public
+services, or business. Lawyers, judges, and mayors were targeted frequently. By
+threatening them, the Legion could dissuade certain policies or discourage a
+politician from running for a seat, opening it for a Legion-sympathetic person.
+Police departments were also frequently targeted, with the Legion needing
+Legionnaires in the police force to lessen the risk of interference. Most
+importantly, the Legion would target buesiness leaders or union leaders to have
+prominent people in their ranks. One such member is Isaac White, a high ranking
+member of the Ford Motor Company. White, along with other prominent
+Legionnaires, were crucial for accelerating Legion recruiting efforts. If
+business figures were not targeted for recruiting purposes, they were targeted
+to incentivize turning a blind eye to the recruiting practices.
+% GO THROUGH AND SOURCE EVERY CLAIM
+Union leaders were an interesting target, with the Legion both acting within
+labor unions and against them. The Legion saw unions as a form of communist
+action, which they were vehemently against. Thus, union organizers and leaders
+were targeted as a show of force against communism. Simultaneously, the Legion
+infiltrated unions to continue their recruiting mission. 
+% GO THROUGH AND SOURCE EVERY CLAIM
+As the Legion grew to over 100,000 members in Michigan alone, so too did their
+infamy. Reporting on their crimes grew, with outlets as large as the New York
+Times reporting on Legion attacks multiple times. With this media prominence,
+along with the attention of the FBI on them, the Legion's demise was certain.
+The Legion fizzled out as the second World War was being fought. Today, the
+Legion is scarcely studied or mentioned, sitting in the shadow of the Klan.
+
+\section{Data}
+
+The relative lack of study on the Legion lends itself to writing a unique paper.
+Of course, data is always a problem when studying a historic topic. Through
+conversations with Henry, I think there are two datasets which are very useful.
+One comes from ProQuest and contains union membership statistics from convention
+minutes and other ledgers. This data would need to be scraped by AI, but then
+should be relatively easy to operate on. The other dataset comes from Ethan
+Kaplan at UMD. I emailed him before the break, and hope to hear soon. He has
+data on union voting statistics. The data, from Henry's description, is very
+detailed, showing voting outcomes for individual unions within companies and
+factories.
+
+The difficult part is not having direct access to either of these datasets. The
+ProQuest data is behind a paywall. I put in a purchase request with the library,
+but have only gotten an auto-reply to this point which practically said "we only
+have the money to keep up with subscription costs". For Kaplan, I will follow up
+a bit into January. Otherwise, I am continuously looking for new datasets which
+may be of use for this project.
+
+\section{Research Design}
+
+I think there are a few avenues to approach this question from. First, a bounded
+discontinuity design. Since the Legion impacted specific factories, unions,
+etc., using a specific factory as the boundary would be an interesting mechanism
+while being relatively agnostic to continuous time treatment of the Legion being there. Next, other history papers using a similar time period use shift-share instruments to account for population changes. I think this would be interesting since the Detroit/Flint area was particularly attractive for black Americans leaving the South. This is still under consideration for me since I am not totally sold on its (non-metrics) relevance. 
+
+If any committee member has thoughts on instruments or other designs which may
+be well suited to this sort of question, please let me know and we can discuss.
+
+\section{Conclusion}
+
+This paper will study the Black Legion's impact on union activity, both within a
+union and more broadly. The Legion is relatively understudied in history and, to
+my knowledge, has never been looked at in economics. Data limitations are always
+a concern, but in my case access appears to be a greater barrier than existence.
+This document serves to introduce the topic, the Legion's history, and discuss
+how to model the question. Please reach out with any questions or if you would
+like to meet.
+
+\end{document}
